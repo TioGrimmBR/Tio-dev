@@ -1,0 +1,339 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "o JS é a linguagem da WEB.",
+    "ano": 1995,
+    "link": "https://www.youtube.com/?gl=BR"
+  },
+  {
+    "nome": "Cabal Online",
+    "descricao": "Cabal Online é um MMORPG Desenvolvido pela Playthisgame.",
+    "ano": 2005,
+    "link": "https://cabal.br.playthisgame.com/pt"
+  },
+  {
+    "nome": "World of Warcraft",
+    "descricao": "World of Warcraft é um MMORPG da Blizzard Entertainment.",
+    "ano": 2004,
+    "link": "https://worldofwarcraft.com/"
+  },
+  {
+    "nome": "Final Fantasy XIV",
+    "descricao": "Final Fantasy XIV é um MMORPG da Square Enix.",
+    "ano": 2010,
+    "link": "https://www.finalfantasyxiv.com/"
+  },
+  {
+    "nome": "The Elder Scrolls Online",
+    "descricao": "The Elder Scrolls Online é um MMORPG da Bethesda Softworks.",
+    "ano": 2014,
+    "link": "https://www.elderscrollsonline.com/"
+  },
+  {
+    "nome": "Black Desert Online",
+    "descricao": "Black Desert Online é um MMORPG da Pearl Abyss.",
+    "ano": 2014,
+    "link": "https://www.blackdesertonline.com/"
+  },
+  {
+    "nome": "Go (Golang) Concurrency Wars",
+    "descricao": "Linguagem de programação compilada, desenvolvida pelo Google, focada em performance e concorrência eficiente, ideal para microsserviços e sistemas de rede.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem_de_programacao",
+      "backend",
+      "sistemas",
+      "google"
+    ]
+  },
+  {
+    "nome": "TypeScript Mastery",
+    "descricao": "Superset de JavaScript que adiciona tipagem estática opcional, aumentando a manutenibilidade e a qualidade do código em grandes projetos frontend e backend.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem_de_programacao",
+      "frontend",
+      "backend",
+      "tipagem"
+    ]
+  },
+  {
+    "nome": "Rust: The Memory Safety Challenge",
+    "descricao": "Linguagem de programação focada em segurança e performance, garantindo thread safety e zero cost abstractions, ideal para desenvolvimento de sistemas operacionais e jogos de alta performance.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem_de_programacao",
+      "sistemas",
+      "performance",
+      "baixo_nível"
+    ]
+  },
+  {
+    "nome": "Kotlin Kodes for Android & JVM",
+    "descricao": "Linguagem moderna e pragmática que roda na JVM e é a linguagem preferida para o desenvolvimento Android nativo, conhecida por sua concisão e interoperabilidade.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem_de_programacao",
+      "android",
+      "backend",
+      "jvm"
+    ]
+  },
+  {
+    "nome": "CSharp Unity Engine Tutorial",
+    "descricao": "Linguagem desenvolvida pela Microsoft, essencial para o ecossistema .NET e amplamente utilizada no desenvolvimento de jogos via Unity e aplicações empresariais.",
+    "data_criacao": "2000",
+    "link": "https://docs.microsoft.com/en-us/dotnet/csharp/",
+    "tags": [
+      "linguagem_de_programacao",
+      "net",
+      "jogos",
+      "backend"
+    ]
+  },
+  {
+    "nome": "React Components Battle Arena",
+    "descricao": "Biblioteca frontend para construção de interfaces de usuário (UIs) baseadas em componentes reutilizáveis e declarativos, mantida pelo Facebook/Meta.",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "biblioteca",
+      "meta"
+    ]
+  },
+  {
+    "nome": "Vue.js Progressive Quest",
+    "descricao": "Framework frontend progressivo e acessível, conhecido por sua curva de aprendizado suave e excelente integração em projetos existentes.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "spa",
+      "javascript_ecossistema"
+    ]
+  },
+  {
+    "nome": "Angular Enterprise Architect",
+    "descricao": "Framework abrangente (full-fledged) mantido pelo Google para construir grandes aplicações Single Page Applications (SPAs) com TypeScript.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "typescript",
+      "google"
+    ]
+  },
+  {
+    "nome": "Node.js Server Survival Guide",
+    "descricao": "Ambiente de execução que permite utilizar JavaScript (e TypeScript) no lado do servidor (backend), famoso por seu modelo de I/O não bloqueante.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/en/",
+    "tags": [
+      "ambiente_de_execucao",
+      "backend",
+      "escalabilidade",
+      "javascript_ecossistema"
+    ]
+  },
+  {
+    "nome": "Django Backend Fortress",
+    "descricao": "Framework web de alto nível, escrito em Python, que incentiva o desenvolvimento rápido e limpo com o princípio 'batteries included'.",
+    "data_criacao": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "python_ecossistema",
+      "orm"
+    ]
+  },
+  {
+    "nome": "Spring Boot Microservices",
+    "descricao": "Framework popular para criar aplicações robustas e microsserviços na JVM, simplificando drasticamente a configuração e o setup do Spring.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microsserviços",
+      "jvm"
+    ]
+  },
+  {
+    "nome": "Next.js Full Stack Render",
+    "descricao": "Framework React de produção que oferece renderização do lado do servidor (SSR), geração de sites estáticos (SSG) e funcionalidades full-stack avançadas.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "fullstack",
+      "react",
+      "ssr",
+      "deployment"
+    ]
+  },
+  {
+    "nome": "Express.js Minimalist API",
+    "descricao": "Framework web minimalista e flexível para Node.js, ideal para construir APIs REST e aplicações web de forma simples e rápida.",
+    "data_criacao": "2010",
+    "link": "https://expressjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "nodejs",
+      "api"
+    ]
+  },
+  {
+    "nome": "PostgreSQL Relational Dungeon",
+    "descricao": "Sistema de banco de dados relacional objeto-orientado, conhecido por sua robustez, extensibilidade e conformidade rigorosa com padrões SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco_de_dados",
+      "sql",
+      "relacional",
+      "opensource"
+    ]
+  },
+  {
+    "nome": "MongoDB NoSQL Document Hunt",
+    "descricao": "Banco de dados NoSQL baseado em documentos (BSON), popular por sua flexibilidade de esquema e escalabilidade horizontal para dados não estruturados.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco_de_dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis In-Memory Speedrun",
+    "descricao": "Armazenamento de estrutura de dados em memória (in-memory data structure store), usado principalmente como cache de alta velocidade e message broker.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco_de_dados",
+      "cache",
+      "performance",
+      "chave_valor"
+    ]
+  },
+  {
+    "nome": "Docker Container Deployment",
+    "descricao": "Plataforma de contêineres que empacota aplicações e suas dependências, garantindo ambientes de desenvolvimento, teste e produção consistentes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "ferramenta",
+      "devops",
+      "conteinerização",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "Kubernetes Cluster Orchestration",
+    "descricao": "Sistema open-source para automatizar a implantação, escalabilidade e gerenciamento de aplicações conteinerizadas, frequentemente abreviado como K8s.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "cloud",
+      "google"
+    ]
+  },
+  {
+    "nome": "Terraform IaC Builder",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de nuvem (AWS, Azure, GCP) e outros serviços de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "cloud",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "AWS Lambda Serverless Event",
+    "descricao": "Serviço de computação serverless da Amazon Web Services (AWS), que permite rodar código em resposta a eventos sem a necessidade de gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "cloud",
+      "serverless",
+      "aws",
+      "funções"
+    ]
+  },
+  {
+    "nome": "Azure DevOps CI/CD Pipeline",
+    "descricao": "Conjunto de serviços da Microsoft que oferece suporte completo para o ciclo de vida de desenvolvimento de software, incluindo CI/CD, repositórios e gestão de projetos (Scrum/Kanban).",
+    "data_criacao": "2018",
+    "link": "https://azure.microsoft.com/en-us/services/devops/",
+    "tags": [
+      "devops",
+      "azure",
+      "cicd",
+      "metodologia"
+    ]
+  },
+  {
+    "nome": "GitHub Actions Workflow Automation",
+    "descricao": "Plataforma de CI/CD nativamente integrada ao GitHub, facilitando a automação de workflows de desenvolvimento, testes e deployment diretamente do repositório.",
+    "data_criacao": "2018",
+    "link": "https://github.com/features/actions",
+    "tags": [
+      "devops",
+      "cicd",
+      "automação",
+      "github"
+    ]
+  },
+  {
+    "nome": "GraphQL Query Language Attack",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook/Meta, permitindo aos clientes solicitar exatamente os dados de que precisam, evitando over-fetching.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "protocolo",
+      "backend",
+      "meta"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS Utility Frontier",
+    "descricao": "Framework CSS 'utility-first' que acelera o desenvolvimento de frontends, permitindo a construção de designs complexos aplicando classes diretamente no markup HTML.",
+    "data_criacao": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "framework",
+      "frontend",
+      "css",
+      "design_system"
+    ]
+  },
+  {
+    "nome": "Svelte Compiler Magic",
+    "descricao": "Framework que compila o código em JavaScript vanilla altamente otimizado durante o build, minimizando o overhead em tempo de execução e o tamanho do bundle.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "performance"
+    ]
+  }
+]
